@@ -1,10 +1,10 @@
-# Bank Customer Churn
+# Bank Customer Classification
 
 One in five of this bank's 10,000 customers left. I used pandas and scikit-learn to find out who they were, then built two models to predict who goes next. The tuned random forest came out ahead, with 86.5% accuracy and an AUC of 0.863.
 
 [View the project page](https://gambal2.github.io/bank-customer-churn/)
 
-![Bank Customer Churn](Bank_Customer_Churn_Thumbnail.png)
+![Bank Customer Classification](Bank_Customer_Churn_Thumbnail.png)
 
 ## The project
 
